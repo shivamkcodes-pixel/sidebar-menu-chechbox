@@ -1,0 +1,288 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:#fff;
+}
+
+.main_box{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.60)),
+    url("./assets/photo.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+#check{
+    display:none;
+}
+
+.btn_one{
+    position:fixed;
+    top:20px;
+    left:20px;
+    z-index:1001;
+}
+
+.btn_one i{
+    color:#fff;
+    font-size:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn_one i:hover{
+    transform:scale(1.15);
+}
+
+.sidebar_menu{
+    position:fixed;
+    top:0;
+    left:-320px;
+    width:300px;
+    height:100vh;
+    background:rgba(20,20,20,.82);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 20px rgba(0,0,0,.6);
+    transition:left .4s ease;
+    z-index:1000;
+}
+
+.logo{
+    padding:20px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.logo a{
+    color:#fff;
+    text-decoration:none;
+    font-size:24px;
+    font-weight:600;
+}
+
+.btn_two i{
+    position:absolute;
+    top:20px;
+    right:20px;
+    color:#fff;
+    font-size:24px;
+    cursor:pointer;
+    opacity:0;
+    transition:.3s;
+}
+
+.menu{
+    margin-top:30px;
+}
+
+.menu ul{
+    list-style:none;
+}
+
+.menu li{
+    padding:16px 25px;
+    transition:.3s;
+}
+
+.menu li:hover{
+    background:rgba(255,255,255,.12);
+}
+
+.menu a,
+.menu i{
+    color:#fff;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.menu i{
+    margin-right:10px;
+}
+
+.social_media{
+    position:absolute;
+    bottom:35px;
+    width:100%;
+    text-align:center;
+}
+
+.social_media a{
+    color:#fff;
+    font-size:22px;
+    margin:0 10px;
+    transition:.3s;
+}
+
+.social_media a:hover{
+    color:#ffd54f;
+    transform:translateY(-3px);
+}
+
+#check:checked~.sidebar_menu{
+    left:0;
+}
+
+#check:checked~.btn_one{
+    opacity:0;
+    pointer-events:none;
+}
+
+#check:checked~.sidebar_menu .btn_two i{
+    opacity:1;
+}
+
+
+.hero-section{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:0 100px;
+}
+
+.hero-section h1{
+    font-size:4rem;
+}
+
+.hero-section h2{
+    margin:20px 0;
+    font-size:2rem;
+    color:#ffd54f;
+}
+
+.hero-section p{
+    max-width:600px;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.hero-section button{
+    margin-top:30px;
+    width:190px;
+    padding:14px;
+    border:none;
+    border-radius:50px;
+    background:#ffd54f;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero-section button:hover{
+    transform:translateY(-5px);
+}
+
+.small-stats,
+.about-section,
+.services-section,
+.contact,
+.footer{
+    padding:80px 10%;
+}
+
+.small-stats{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat h2{
+    font-size:3rem;
+    color:#ffd54f;
+}
+
+.about-section h2,
+.services-section h2,
+.contact h2{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.about-section p{
+    max-width:700px;
+    line-height:1.8;
+}
+
+.card{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.cards{
+    width:220px;
+    height:140px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.2);
+    background:rgba(255,255,255,.08);
+    transition:.3s;
+}
+
+.cards:hover{
+    transform:translateY(-8px);
+    background:#ffd54f;
+    color:#111;
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+.footer{
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.15);
+    color:#ccc;
+}
+
+@media(max-width:768px){
+
+.hero-section{
+    padding:0 30px;
+}
+
+.hero-section h1{
+    font-size:2.6rem;
+}
+
+.hero-section h2{
+    font-size:1.4rem;
+}
+
+.hero-section p{
+    width:100%;
+}
+
+.small-stats{
+    flex-direction:column;
+}
+
+.card{
+    justify-content:center;
+}
+
+.cards{
+    width:100%;
+}
+}
